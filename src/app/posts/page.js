@@ -30,7 +30,11 @@ export default function Posts() {
            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
            <Link href="/posts/4" className="bg-white font-bold rounded-2xl px-2 mt-4 ">Check Out</Link>
         </div>
+
+        
 </div>
+      
+
     </main>
  )
 }

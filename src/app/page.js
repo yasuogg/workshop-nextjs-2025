@@ -1,9 +1,11 @@
-import Image from "next/image";
+import Hero from "./components/landing_page/hero";
 
 export default function Home() {
   return (
    <main>
-    <h1>welcome to the NEXT JS - NCS CLUB</h1>
+
+        <Hero />
+
     </main>
   );
 }
